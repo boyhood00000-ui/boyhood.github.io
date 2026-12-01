@@ -1,120 +1,484 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BOYHOOD</title>
-    <style>
-        /* Base Styles */
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            color: #000000;
-            background-color: #fafbfc;
-            line-height: 1.6;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THE BOY ISSUE — An Archive of Boyhood</title>
 
-        /* Container wrapper */
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 20px;
-        }
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700;800&display=swap');
 
-        /* Header & Navigation */
-        header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 20px 0;
-            border-bottom: 1px solid #000000;
-        }
-        .logo {
-            font-weight: bold;
-            font-size: 1.2rem;
-            text-decoration: none;
-            color: #000000;
-        }
-        nav a {
-            margin-left: 20px;
-            text-decoration: none;
-            color: #000000;
-            font-size: 0.95rem;
-        }
-        nav a:hover {
-            color: #000000;
-        }
+:root {
+  --paper: #f3f0e8;
+  --ink: #171714;
+  --red: #792e32;
+  --muted: #77736b;
+  --line: #c9c4b9;
+}
 
-        /* Hero / Main Section */
-        .hero {
-            text-align: center;
-            padding: 100px 20px;
-        }
-        .hero h1 {
-            font-size: 2.5rem;
-            margin-bottom: 15px;
-            color: #000000;
-            letter-spacing: -0.5px;
-        }
-        .hero p {
-            font-size: 1.2rem;
-            color: #000000;
-            max-width: 600px;
-            margin: 0 auto 30px auto;
-        }
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
-        /* Call To Action Button */
-        .cta-btn {
-            display: inline-block;
-            background-color: #FFFFFF;
-            color: white;
-            padding: 12px 24px;
-            font-size: 1rem;
-            font-weight: 600;
-            text-decoration: none;
-            border-radius: 6px;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
-            transition: background-color 0.2s;
-        }
-        .cta-btn:hover {
-            background-color: #000000;
-        }
+html {
+  scroll-behavior: smooth;
+}
 
-        /* Footer */
-        footer {
-            text-align: center;
-            padding: 40px 0;
-            font-size: 0.85rem;
-            color: #000000;
-            border-top: 1px solid #000000;
-            margin-top: 60px;
-        }
-    </style>
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.topline {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 5%;
+  border-bottom: 1px solid var(--line);
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+header {
+  padding: 30px 5% 20px;
+  text-align: center;
+}
+
+.logo {
+  font-size: clamp(48px, 11vw, 130px);
+  font-weight: 800;
+  letter-spacing: -8px;
+  line-height: .95;
+  text-transform: uppercase;
+}
+
+.subtitle {
+  margin-top: 17px;
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--red);
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  padding: 17px 10px;
+  margin-top: 30px;
+  border-top: 1px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+nav a:hover {
+  color: var(--red);
+}
+
+.hero {
+  padding: 90px 10% 100px;
+  text-align: center;
+  border-bottom: 1px solid var(--line);
+}
+
+.eyebrow {
+  font-family: 'DM Mono', monospace;
+  color: var(--red);
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(38px, 6vw, 76px);
+  line-height: 1.13;
+  font-weight: 600;
+  max-width: 900px;
+  margin: auto;
+}
+
+.hero h1 em {
+  color: var(--red);
+}
+
+.hero p {
+  max-width: 570px;
+  margin: 30px auto 0;
+  font-size: 15px;
+  color: #555149;
+  line-height: 1.9;
+}
+
+.stamp {
+  width: 105px;
+  height: 105px;
+  margin: 55px auto 0;
+}
+
+.section {
+  padding: 85px 10%;
+  border-bottom: 1px solid var(--line);
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  border-bottom: 1px solid var(--ink);
+  padding-bottom: 15px;
+  margin-bottom: 35px;
+}
+
+.section-heading h2 {
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.section-heading span {
+  font-family: 'DM Mono', monospace;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 65px;
+}
+
+.about-grid h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 34px;
+  line-height: 1.3;
+}
+
+.about-grid p {
+  font-size: 14px;
+  line-height: 2;
+  color: #514e47;
+  margin-bottom: 18px;
+}
+
+.archive-intro {
+  text-align: center;
+  padding: 35px 0;
+}
+
+.archive-intro h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.archive-intro p {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.archive-placeholder {
+  border: 1px dashed var(--line);
+  padding: 55px 20px;
+  text-align: center;
+  margin-top: 35px;
+}
+
+.archive-placeholder .number {
+  font-family: 'DM Mono', monospace;
+  color: var(--red);
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+.archive-placeholder h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.archive-placeholder p {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.contribute {
+  background: var(--ink);
+  color: var(--paper);
+  padding: 90px 10%;
+  text-align: center;
+}
+
+.contribute .eyebrow {
+  color: #c38b83;
+}
+
+.contribute h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(38px, 6vw, 65px);
+  line-height: 1.15;
+  margin-bottom: 25px;
+}
+
+.contribute p {
+  max-width: 600px;
+  margin: 0 auto 20px;
+  font-size: 14px;
+  color: #d0ccc3;
+  line-height: 1.9;
+}
+
+.coming-soon {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 13px 30px;
+  border: 1px solid #b8aaa0;
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.contact {
+  text-align: center;
+  padding: 80px 10%;
+}
+
+.contact h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.contact p {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.contact a {
+  color: var(--red);
+  text-decoration: underline;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 5%;
+  border-top: 1px solid var(--line);
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+
+@media (max-width: 650px) {
+  .logo {
+    letter-spacing: -3px;
+  }
+
+  nav {
+    gap: 16px;
+    font-size: 9px;
+    flex-wrap: wrap;
+  }
+
+  .hero {
+    padding: 65px 7%;
+  }
+
+  .section {
+    padding: 65px 7%;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .contribute {
+    padding: 70px 7%;
+  }
+
+  footer {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}
+</style>
 </head>
+
 <body>
 
-    <div class="container">
-        <!-- Top Navigation -->
-        <header>
-            <a href="#" class="logo">boyhood</a>
-            <nav>
-                <a href="mailto:boyhood00000@gmail.com">Contact</a>
-            </nav>
-        </header>
+<div class="topline">
+  <span>Independent Editorial Project</span>
+  <span>Est. 2026</span>
+</div>
 
-        <!-- Main Landing Content -->
-        <main class="hero">
-            <h1>Welcome</h1>
-            <p>Coming soon </p>
-            <a href="mailto:boyhood00000@gmail.com" class="cta-btn"></a>
-        </main>
+<header>
+  <div class="logo">THE BOY ISSUE</div>
+  <div class="subtitle">A portrait of boyhood in the present tense</div>
 
-        <!-- Footer -->
-        <footer>
-            <p>&copy; 2026 boyhood. All rights reserved.</p>
-        </footer>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#archive">The Archive</a>
+    <a href="#contribute">Contribute</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="eyebrow">An ongoing inquiry into boyhood</div>
+
+  <h1>
+    Everyone has something to say about boys.
+    <em>But what are boys saying?</em>
+  </h1>
+
+  <p>
+    The internet, the media, the manosphere, the politicians,
+    the girls. Everyone seems to have an opinion about the
+    state of young men. But what does it actually feel like
+    to grow up male today?
+  </p>
+
+  <p>
+    THE BOY ISSUE is an independent editorial project
+    documenting the thoughts, feelings, desires, anxieties,
+    contradictions and everyday experiences of boys growing up.
+    Less commentary about boys. More boys doing the talking.
+  </p>
+
+  <!-- Original abstract scientific emblem -->
+  <svg class="stamp" viewBox="0 0 120 120"
+       xmlns="http://www.w3.org/2000/svg"
+       fill="none" stroke="#792e32" stroke-width="1.2">
+    <circle cx="60" cy="60" r="48"/>
+    <circle cx="60" cy="60" r="30"/>
+    <ellipse cx="60" cy="60" rx="16" ry="48"
+             transform="rotate(45 60 60)"/>
+    <ellipse cx="60" cy="60" rx="16" ry="48"
+             transform="rotate(-45 60 60)"/>
+    <circle cx="60" cy="60" r="5" fill="#792e32"/>
+    <circle cx="60" cy="12" r="2" fill="#792e32"/>
+    <circle cx="102" cy="60" r="2" fill="#792e32"/>
+  </svg>
+</section>
+
+<section class="section" id="about">
+  <div class="section-heading">
+    <h2>01 / About the project</h2>
+    <span>THE PREMISE</span>
+  </div>
+
+  <div class="about-grid">
+    <h3>So, what exactly is going on with the boys?</h3>
+
+    <div>
+      <p>
+        Boyhood is an experience constantly discussed,
+        dissected, categorized and interpreted by everyone
+        except, perhaps, the boys themselves.
+      </p>
+
+      <p>
+        THE BOY ISSUE seeks to create a space for first-person
+        accounts of growing up male. Through personal writing,
+        diary entries, confessions, observations and essays,
+        we are interested in the interior lives of boys:
+        the ordinary, the uncomfortable, the funny,
+        the complicated and the unspoken.
+      </p>
+
+      <p>
+        This is not an attempt to define masculinity or
+        prescribe what being a boy should look like.
+        It is an invitation to listen, observe and document.
+      </p>
     </div>
+  </div>
+</section>
+
+<section class="section" id="archive">
+  <div class="section-heading">
+    <h2>02 / The Archive</h2>
+    <span>PERSONAL ACCOUNTS & OBSERVATIONS</span>
+  </div>
+
+  <div class="archive-intro">
+    <h3>In their own words.</h3>
+    <p>
+      A growing collection of personal accounts of boyhood.
+    </p>
+  </div>
+
+  <div class="archive-placeholder">
+    <div class="number">VOL. 001 — PENDING</div>
+    <h4>The archive is taking shape.</h4>
+    <p>
+      Personal accounts, diary entries and confessions
+      will appear here.
+    </p>
+  </div>
+</section>
+
+<section class="contribute" id="contribute">
+  <div class="eyebrow">03 / Participation</div>
+
+  <h2>Have something to say?</h2>
+
+  <p>
+    We're interested in hearing directly from boys and
+    young men aged 14–20. The things you think about,
+    the things you don't understand, the things you
+    wouldn't necessarily tell anyone else.
+  </p>
+
+  <p>
+    Diary entries, short essays, anonymous confessions,
+    observations, letters, fragments. There is no
+    particular way you need to write.
+  </p>
+
+  <div class="coming-soon">Submissions opening soon</div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Get in touch.</h2>
+  <p>
+    Questions, ideas or general correspondence?
+    <br><br>
+    <a href="mailto:YOUR-EMAIL-HERE">YOUR-EMAIL-HERE</a>
+  </p>
+</section>
+
+</main>
+
+<footer>
+  <span>THE BOY ISSUE © 2026</span>
+  <span>An independent editorial project</span>
+  <span>End of document.</span>
+</footer>
 
 </body>
 </html>
+
