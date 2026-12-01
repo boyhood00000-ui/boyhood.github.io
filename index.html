@@ -4,23 +4,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>THE BOY ISSUE — An Archive of Boyhood</title>
+
+<title>THE BOY ISSUE</title>
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700;800&display=swap');
-
-:root {
-  --paper: #f3f0e8;
-  --ink: #171714;
-  --red: #792e32;
-  --muted: #77736b;
-  --line: #c9c4b9;
-}
-
 * {
   box-sizing: border-box;
-  margin: 0;
-  padding: 0;
 }
 
 html {
@@ -28,153 +17,139 @@ html {
 }
 
 body {
-  background: var(--paper);
-  color: var(--ink);
-  font-family: 'Inter', sans-serif;
-  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  color: #000000;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 16px;
+  line-height: 1.5;
 }
 
 a {
-  color: inherit;
-  text-decoration: none;
+  color: #000000;
+  text-decoration: underline;
+}
+
+a:hover {
+  background: #000000;
+  color: #ffffff;
 }
 
 .topline {
   display: flex;
   justify-content: space-between;
-  padding: 12px 5%;
-  border-bottom: 1px solid var(--line);
-  font-family: 'DM Mono', monospace;
-  font-size: 10px;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
+  padding: 8px 4%;
+  border-bottom: 1px solid black;
+  font-size: 12px;
 }
 
 header {
-  padding: 30px 5% 20px;
+  padding: 35px 4% 20px;
   text-align: center;
 }
 
 .logo {
-  font-size: clamp(48px, 11vw, 130px);
-  font-weight: 800;
-  letter-spacing: -8px;
-  line-height: .95;
-  text-transform: uppercase;
+  font-size: clamp(42px, 10vw, 112px);
+  font-weight: bold;
+  letter-spacing: -4px;
+  line-height: 1;
 }
 
 .subtitle {
-  margin-top: 17px;
-  font-family: 'DM Mono', monospace;
-  font-size: 11px;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  color: var(--red);
+  margin-top: 15px;
+  font-size: 14px;
+  font-style: italic;
 }
 
 nav {
   display: flex;
   justify-content: center;
-  gap: 35px;
-  padding: 17px 10px;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 12px;
   margin-top: 30px;
-  border-top: 1px solid var(--ink);
-  border-bottom: 1px solid var(--ink);
-  font-family: 'DM Mono', monospace;
-  font-size: 11px;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-}
-
-nav a:hover {
-  color: var(--red);
+  border-top: 1px solid black;
+  border-bottom: 1px solid black;
+  font-size: 14px;
 }
 
 .hero {
-  padding: 90px 10% 100px;
+  padding: 90px 12%;
   text-align: center;
-  border-bottom: 1px solid var(--line);
+  border-bottom: 1px solid black;
 }
 
 .eyebrow {
-  font-family: 'DM Mono', monospace;
-  color: var(--red);
-  font-size: 11px;
-  letter-spacing: 2px;
+  font-size: 12px;
   text-transform: uppercase;
+  letter-spacing: 2px;
   margin-bottom: 25px;
 }
 
 .hero h1 {
-  font-family: 'Playfair Display', serif;
-  font-size: clamp(38px, 6vw, 76px);
-  line-height: 1.13;
-  font-weight: 600;
-  max-width: 900px;
+  max-width: 850px;
   margin: auto;
+  font-size: clamp(32px, 5vw, 60px);
+  line-height: 1.15;
+  font-weight: normal;
 }
 
 .hero h1 em {
-  color: var(--red);
+  font-weight: bold;
 }
 
 .hero p {
-  max-width: 570px;
-  margin: 30px auto 0;
-  font-size: 15px;
-  color: #555149;
-  line-height: 1.9;
+  max-width: 620px;
+  margin: 25px auto;
+  line-height: 1.8;
 }
 
 .stamp {
-  width: 105px;
-  height: 105px;
-  margin: 55px auto 0;
+  display: block;
+  width: 100px;
+  height: 100px;
+  margin: 45px auto 0;
 }
 
 .section {
-  padding: 85px 10%;
-  border-bottom: 1px solid var(--line);
+  padding: 70px 12%;
+  border-bottom: 1px solid black;
 }
 
 .section-heading {
   display: flex;
   justify-content: space-between;
-  align-items: baseline;
-  border-bottom: 1px solid var(--ink);
-  padding-bottom: 15px;
+  border-bottom: 1px solid black;
+  padding-bottom: 10px;
   margin-bottom: 35px;
 }
 
 .section-heading h2 {
-  font-size: 12px;
-  letter-spacing: 2px;
-  text-transform: uppercase;
+  margin: 0;
+  font-size: 15px;
+  font-weight: bold;
 }
 
 .section-heading span {
-  font-family: 'DM Mono', monospace;
-  color: var(--muted);
-  font-size: 10px;
+  font-size: 12px;
 }
 
 .about-grid {
   display: grid;
   grid-template-columns: 1fr 1.5fr;
-  gap: 65px;
+  gap: 60px;
 }
 
 .about-grid h3 {
-  font-family: 'Playfair Display', serif;
-  font-size: 34px;
-  line-height: 1.3;
+  font-size: 32px;
+  line-height: 1.25;
+  font-weight: normal;
 }
 
 .about-grid p {
-  font-size: 14px;
-  line-height: 2;
-  color: #514e47;
-  margin-bottom: 18px;
+  line-height: 1.9;
+  margin-bottom: 20px;
 }
 
 .archive-intro {
@@ -183,120 +158,80 @@ nav a:hover {
 }
 
 .archive-intro h3 {
-  font-family: 'Playfair Display', serif;
-  font-size: 35px;
-  margin-bottom: 15px;
-}
-
-.archive-intro p {
-  font-size: 14px;
-  color: var(--muted);
+  font-size: 32px;
+  font-weight: normal;
 }
 
 .archive-placeholder {
-  border: 1px dashed var(--line);
+  border: 1px solid black;
   padding: 55px 20px;
   text-align: center;
-  margin-top: 35px;
-}
-
-.archive-placeholder .number {
-  font-family: 'DM Mono', monospace;
-  color: var(--red);
-  font-size: 12px;
-  margin-bottom: 15px;
 }
 
 .archive-placeholder h4 {
-  font-family: 'Playfair Display', serif;
-  font-size: 25px;
-  margin-bottom: 10px;
+  font-size: 24px;
+  font-weight: normal;
 }
 
-.archive-placeholder p {
-  font-size: 13px;
-  color: var(--muted);
+.number {
+  font-size: 12px;
+  letter-spacing: 1px;
 }
 
 .contribute {
-  background: var(--ink);
-  color: var(--paper);
-  padding: 90px 10%;
+  padding: 80px 12%;
+  background: black;
+  color: white;
   text-align: center;
 }
 
 .contribute .eyebrow {
-  color: #c38b83;
+  margin-bottom: 25px;
 }
 
 .contribute h2 {
-  font-family: 'Playfair Display', serif;
   font-size: clamp(38px, 6vw, 65px);
-  line-height: 1.15;
+  font-weight: normal;
   margin-bottom: 25px;
 }
 
 .contribute p {
   max-width: 600px;
-  margin: 0 auto 20px;
-  font-size: 14px;
-  color: #d0ccc3;
+  margin: 20px auto;
   line-height: 1.9;
 }
 
 .coming-soon {
   display: inline-block;
+  border: 1px solid white;
+  padding: 12px 30px;
   margin-top: 25px;
-  padding: 13px 30px;
-  border: 1px solid #b8aaa0;
-  font-family: 'DM Mono', monospace;
-  font-size: 11px;
-  letter-spacing: 2px;
+  font-size: 13px;
+  letter-spacing: 1px;
   text-transform: uppercase;
 }
 
 .contact {
+  padding: 70px 10%;
   text-align: center;
-  padding: 80px 10%;
 }
 
 .contact h2 {
-  font-family: 'Playfair Display', serif;
-  font-size: 38px;
-  margin-bottom: 15px;
-}
-
-.contact p {
-  font-size: 14px;
-  color: var(--muted);
-}
-
-.contact a {
-  color: var(--red);
-  text-decoration: underline;
+  font-size: 36px;
+  font-weight: normal;
 }
 
 footer {
   display: flex;
   justify-content: space-between;
-  padding: 20px 5%;
-  border-top: 1px solid var(--line);
-  font-family: 'DM Mono', monospace;
-  font-size: 10px;
-  letter-spacing: 1px;
-  color: var(--muted);
-  text-transform: uppercase;
+  padding: 15px 4%;
+  border-top: 1px solid black;
+  font-size: 12px;
 }
 
 @media (max-width: 650px) {
   .logo {
-    letter-spacing: -3px;
-  }
-
-  nav {
-    gap: 16px;
-    font-size: 9px;
-    flex-wrap: wrap;
+    letter-spacing: -2px;
   }
 
   .hero {
@@ -304,21 +239,26 @@ footer {
   }
 
   .section {
-    padding: 65px 7%;
+    padding: 55px 7%;
   }
 
   .about-grid {
     grid-template-columns: 1fr;
-    gap: 25px;
+    gap: 15px;
+  }
+
+  .section-heading {
+    gap: 10px;
+    flex-wrap: wrap;
   }
 
   .contribute {
-    padding: 70px 7%;
+    padding: 65px 7%;
   }
 
   footer {
     flex-direction: column;
-    gap: 10px;
+    gap: 8px;
     text-align: center;
   }
 }
@@ -328,26 +268,28 @@ footer {
 <body>
 
 <div class="topline">
-  <span>Independent Editorial Project</span>
-  <span>Est. 2026</span>
+  <span>INDEPENDENT EDITORIAL PROJECT</span>
+  <span>EST. 2026</span>
 </div>
 
 <header>
   <div class="logo">THE BOY ISSUE</div>
-  <div class="subtitle">A portrait of boyhood in the present tense</div>
+  <div class="subtitle">
+    A portrait of boyhood in the present tense.
+  </div>
 
   <nav>
-    <a href="#about">About</a>
-    <a href="#archive">The Archive</a>
-    <a href="#contribute">Contribute</a>
-    <a href="#contact">Contact</a>
+    <a href="#about">ABOUT</a>
+    <a href="#archive">THE ARCHIVE</a>
+    <a href="#contribute">CONTRIBUTE</a>
+    <a href="#contact">CONTACT</a>
   </nav>
 </header>
 
 <main>
 
 <section class="hero">
-  <div class="eyebrow">An ongoing inquiry into boyhood</div>
+  <div class="eyebrow">AN ONGOING INQUIRY INTO BOYHOOD</div>
 
   <h1>
     Everyone has something to say about boys.
@@ -368,25 +310,25 @@ footer {
     Less commentary about boys. More boys doing the talking.
   </p>
 
-  <!-- Original abstract scientific emblem -->
   <svg class="stamp" viewBox="0 0 120 120"
        xmlns="http://www.w3.org/2000/svg"
-       fill="none" stroke="#792e32" stroke-width="1.2">
+       fill="none" stroke="black" stroke-width="1.2">
     <circle cx="60" cy="60" r="48"/>
     <circle cx="60" cy="60" r="30"/>
     <ellipse cx="60" cy="60" rx="16" ry="48"
              transform="rotate(45 60 60)"/>
     <ellipse cx="60" cy="60" rx="16" ry="48"
              transform="rotate(-45 60 60)"/>
-    <circle cx="60" cy="60" r="5" fill="#792e32"/>
-    <circle cx="60" cy="12" r="2" fill="#792e32"/>
-    <circle cx="102" cy="60" r="2" fill="#792e32"/>
+    <circle cx="60" cy="60" r="5" fill="black"/>
+    <circle cx="60" cy="12" r="2" fill="black"/>
+    <circle cx="102" cy="60" r="2" fill="black"/>
   </svg>
 </section>
 
 <section class="section" id="about">
+
   <div class="section-heading">
-    <h2>01 / About the project</h2>
+    <h2>01 / ABOUT THE PROJECT</h2>
     <span>THE PREMISE</span>
   </div>
 
@@ -416,19 +358,19 @@ footer {
       </p>
     </div>
   </div>
+
 </section>
 
 <section class="section" id="archive">
+
   <div class="section-heading">
-    <h2>02 / The Archive</h2>
+    <h2>02 / THE ARCHIVE</h2>
     <span>PERSONAL ACCOUNTS & OBSERVATIONS</span>
   </div>
 
   <div class="archive-intro">
     <h3>In their own words.</h3>
-    <p>
-      A growing collection of personal accounts of boyhood.
-    </p>
+    <p>A growing collection of personal accounts of boyhood.</p>
   </div>
 
   <div class="archive-placeholder">
@@ -439,10 +381,12 @@ footer {
       will appear here.
     </p>
   </div>
+
 </section>
 
 <section class="contribute" id="contribute">
-  <div class="eyebrow">03 / Participation</div>
+
+  <div class="eyebrow">03 / PARTICIPATION</div>
 
   <h2>Have something to say?</h2>
 
@@ -459,15 +403,17 @@ footer {
     particular way you need to write.
   </p>
 
-  <div class="coming-soon">Submissions opening soon</div>
+  <div class="coming-soon">SUBMISSIONS OPENING SOON</div>
+
 </section>
 
 <section class="contact" id="contact">
   <h2>Get in touch.</h2>
+
   <p>
     Questions, ideas or general correspondence?
     <br><br>
-    <a href="mailto:YOUR-EMAIL-HERE">YOUR-EMAIL-HERE</a>
+    <a href="mailto:boyhood00000@gmail.com">boyhood00000@gmail.com</a>
   </p>
 </section>
 
@@ -475,10 +421,9 @@ footer {
 
 <footer>
   <span>THE BOY ISSUE © 2026</span>
-  <span>An independent editorial project</span>
-  <span>End of document.</span>
+  <span>AN INDEPENDENT EDITORIAL PROJECT</span>
+  <span>END OF DOCUMENT.</span>
 </footer>
 
 </body>
 </html>
-
