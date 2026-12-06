@@ -8,40 +8,40 @@
 <title>the boy issue</title>
 
 <style>
-  
+
+/* GLOBAL */
+
 * {
-  box-sizing: border-box;
+    box-sizing: border-box;
 }
 
 html {
-  scroll-behavior: smooth;
+    scroll-behavior: smooth;
 }
 
 body {
-  margin: 0;
-  padding: 0;
-  background: white;
-  color: black;
-  font-family: "Times New Roman", Times, serif;
-  font-size: 16px;
-  line-height: 1.5;
+    margin: 0;
+    padding: 0;
+    background: white;
+    color: black;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 16px;
+    line-height: 1.5;
 }
 
 a {
-  color: black;
-  text-decoration: underline;
+    color: black;
+    text-decoration: underline;
 }
 
 a:hover {
-  background: black;
-  color: white;
+    background: black;
+    color: white;
 }
 
 /* TOP LINE */
 
 .topline {
-  display: flex;
-    justify-content: space-between;
     padding: 5px 4%;
     border-bottom: 1px solid black;
     font-size: 12px;
@@ -50,35 +50,35 @@ a:hover {
 /* HEADER */
 
 header {
-    padding: 18px 4% 12px;
+    padding: 18px 4% 0;
     text-align: left;
-}
 }
 
 .logo {
-  font-size: clamp(42px, 10vw, 112px);
-  font-weight: bold;
-  letter-spacing: -4px;
-  line-height: 1;
+    font-size: clamp(42px, 10vw, 112px);
+    font-weight: bold;
+    letter-spacing: -4px;
+    line-height: 1;
 }
 
 .subtitle {
-  margin-top: 15px;
-  font-size: 14px;
-  font-style: italic;
+    margin-top: 8px;
+    font-size: 14px;
+    font-style: italic;
 }
 
 .instagram-icon {
-  display: inline-block;
-  color: black;
-  line-height: 0;
-  text-decoration: none;
+    display: inline-block;
+    color: black;
+    line-height: 0;
+    text-decoration: none;
+    vertical-align: middle;
 }
 
 .instagram-icon:hover {
-  opacity: 0.5;
-  background: white;
-  color: black;
+    background: white;
+    color: black;
+    opacity: 0.5;
 }
 
 /* NAVIGATION */
@@ -89,309 +89,115 @@ nav {
     flex-wrap: wrap;
     gap: 25px;
     padding: 9px 0;
-    margin-top: 15px;
+    margin-top: 14px;
     border-top: 1px solid black;
     border-bottom: 1px solid black;
     font-size: 14px;
 }
-}
-/* HERO */
+
+/* INTRODUCTION */
 
 .hero {
-    padding: 45px 4%;
-    text-align: left;
+    padding: 38px 4% 35px;
     border-bottom: 1px solid black;
-}
-}
-
-.eyebrow {
-  font-size: 12px;
-  text-transform: uppercase;
-  letter-spacing: 2px;
-  margin-bottom: 25px;
+    text-align: left;
 }
 
 .hero h1 {
-  max-width: 850px;
-  margin: auto;
-  font-size: clamp(32px, 5vw, 60px);
-  line-height: 1.15;
-  font-weight: normal;
+    max-width: 850px;
+    margin: 0 0 22px;
+    font-size: clamp(32px, 5vw, 60px);
+    line-height: 1.15;
+    font-weight: normal;
 }
 
 .hero h1 em {
-  font-weight: bold;
+    font-weight: bold;
 }
 
 .hero p {
     max-width: 680px;
-    margin: 18px 0;
-    line-height: 1.7;
+    margin: 16px 0;
+    line-height: 1.75;
 }
 
 .stamp {
-  display: block;
-  width: 100px;
-  height: 100px;
-  margin: 45px auto 0;
+    display: block;
+    width: 85px;
+    height: 85px;
+    margin: 28px 0 0;
 }
 
 /* GENERAL SECTIONS */
 
 .section {
-  padding: 70px 12%;
-  border-bottom: 1px solid black;
+    padding: 55px 12%;
+    border-bottom: 1px solid black;
 }
 
 .section-heading {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  border-bottom: 1px solid black;
-  padding-bottom: 10px;
-  margin-bottom: 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 10px;
+    border-bottom: 1px solid black;
+    padding-bottom: 10px;
+    margin-bottom: 35px;
 }
 
 .section-heading h2 {
-  margin: 0;
-  font-size: 15px;
-  font-weight: bold;
+    margin: 0;
+    font-size: 15px;
+    font-weight: bold;
 }
 
 .section-heading span {
-  font-size: 12px;
+    font-size: 12px;
 }
 
 /* ABOUT */
 
 #about {
-    display: block;
-    text-align: left !important;
+    text-align: left;
 }
 
 .about-grid {
     display: grid;
     grid-template-columns: 1fr 1.5fr;
-    gap: 50px;
+    gap: 45px;
     align-items: start;
-    text-align: left !important;
 }
 
-.about-grid h3,
-.about-grid p,
-.about-grid div {
-    text-align: left !important;
-}
-/* ARCHIVE */
-
-.archive-intro {
-  text-align: left;
-  padding: 35px 0;
+.about-grid h3 {
+    font-size: 32px;
+    line-height: 1.25;
+    font-weight: normal;
+    margin-top: 0;
 }
 
-.archive-intro h3 {
-  font-size: 32px;
-  font-weight: normal;
+.about-grid p {
+    line-height: 1.9;
+    margin: 0 0 20px;
 }
 
-.archive-placeholder {
-  border: 1px solid black;
-  padding: 55px 20px;
-  text-align: center;
-}
+/* METHODOLOGY */
 
-.archive-placeholder h4 {
-  font-size: 24px;
-  font-weight: normal;
-}
-
-.number {
-  font-size: 12px;
-  letter-spacing: 1px;
-}
-
-/* PARTICIPATION */
-
-.contribute {
-  padding: 85px 12% 100px;
-  background: white;
-  color: black;
-  text-align: left;
-  border-top: 1px solid black;
-  border-bottom: 1px solid black;
-}
-
-.contribute .section-heading {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  border-bottom: 1px solid black;
-  padding-bottom: 15px;
-  margin-bottom: 55px;
-}
-
-.contribute .section-heading h2 {
-  font-size: 15px;
-  font-weight: bold;
-}
-
-.contribute h3 {
-  font-size: 23px;
-  font-weight: normal;
-  margin-top: 55px;
-  margin-bottom: 20px;
-}
-
-.contribute p {
-  max-width: 680px;
-  margin: 18px 0 22px;
-  line-height: 1.85;
-}
-
-.contribute ul {
-  max-width: 650px;
-  padding-left: 25px;
-  margin-top: 20px;
-  margin-bottom: 35px;
-  line-height: 1.85;
-}
-
-.contribute li {
-  padding-left: 5px;
-  margin-bottom: 9px;
-}
-
-.contribute p em {
-  display: block;
-  max-width: 600px;
-  font-size: 20px;
-  line-height: 1.6;
-  margin-top: 30px;
-  margin-bottom: 35px;
-}
-
-/* EMAIL BUTTON */
-
-.contribute .email-button,
-.contribute .coming-soon {
-  display: inline-block;
-  margin-top: 30px;
-  padding: 13px 26px;
-  background: white;
-  color: black;
-  border: 1px solid black;
-  font-family: "Times New Roman", Times, serif;
-  font-size: 13px;
-  letter-spacing: 2px;
-  text-decoration: none;
-  text-transform: uppercase;
-  transition: background 0.2s ease, color 0.2s ease;
-}
-
-.contribute .email-button:hover,
-.contribute .coming-soon:hover {
-  background: black;
-  color: white;
-}
-
-/* CONTACT */
-
-.contact {
-  padding: 70px 10%;
-  text-align: center;
-  border-top: 1px solid black;
-}
-
-.contact h2 {
-  font-size: 36px;
-  font-weight: normal;
-}
-
-/* FOOTER */
-
-footer {
-  display: flex;
-  justify-content: space-between;
-  padding: 15px 4%;
-  border-top: 1px solid black;
-  font-size: 12px;
-}
-
-/* MOBILE */
-
-@media (max-width: 650px) {
-
-  .logo {
-    letter-spacing: -2px;
-  }
-
-  .hero {
-    padding: 65px 7%;
-  }
-
-  .section {
-    padding: 55px 7%;
-  }
-
-  .about-grid {
-    grid-template-columns: 1fr;
-    gap: 15px;
-  }
-
-  .section-heading {
-    gap: 10px;
-    flex-wrap: wrap;
-  }
-
-  .contribute {
-    padding: 55px 7% 70px;
-  }
-
-  .contribute .section-heading {
-    margin-bottom: 35px;
-  }
-
-  .contribute h3 {
-    margin-top: 40px;
-    font-size: 21px;
-  }
-
-  .contribute p,
-  .contribute ul {
-    font-size: 15px;
-  }
-
-  .contribute p em {
-    font-size: 18px;
-  }
-
-  .contact {
-    padding: 55px 7%;
-  }
-
-  footer {
-    flex-direction: column;
-    gap: 8px;
-    text-align: center;
-  }
-}
-  
 .methodology {
-    padding: 85px 12% 100px;
+    padding: 55px 12%;
     background: white;
     color: black;
     text-align: left;
-    border-top: 1px solid black;
     border-bottom: 1px solid black;
 }
 
 .methodology .section-heading {
     display: flex;
     justify-content: space-between;
-    align-items: left;
+    align-items: baseline;
     border-bottom: 1px solid black;
     padding-bottom: 12px;
-    margin-bottom: 45px;
+    margin-bottom: 35px;
 }
 
 .methodology h2 {
@@ -413,85 +219,223 @@ footer {
     margin: 0 0 22px;
 }
 
-@media (max-width: 650px) {
-    .methodology {
-        padding: 60px 7% 70px;
-    }
+/* ARCHIVE */
+
+.archive-intro {
+    text-align: left;
+    padding: 25px 0;
 }
-  body {
+
+.archive-intro h3 {
+    font-size: 32px;
+    font-weight: normal;
+}
+
+.archive-placeholder {
+    border: 1px solid black;
+    padding: 35px 20px;
     text-align: left;
 }
-/* GLOBAL LEFT ALIGNMENT */
 
-body,
-body * {
-    text-align: left !important;
+.archive-placeholder h4 {
+    font-size: 24px;
+    font-weight: normal;
 }
 
-/* HEADER */
-header {
-    text-align: left !important;
+.number {
+    font-size: 12px;
+    letter-spacing: 1px;
 }
 
-/* NAVIGATION */
-nav {
-    justify-content: flex-start !important;
+/* PARTICIPATION */
+
+.contribute {
+    padding: 55px 12% 70px;
+    background: white;
+    color: black;
+    text-align: left;
+    border-bottom: 1px solid black;
 }
 
-/* INTRODUCTION */
-.hero {
-    text-align: left !important;
+.contribute .section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 1px solid black;
+    padding-bottom: 15px;
+    margin-bottom: 40px;
 }
 
-.hero h1 {
-    margin-left: 0;
-    margin-right: 0;
+.contribute .section-heading h2 {
+    font-size: 15px;
+    font-weight: bold;
 }
 
-.hero p {
-    margin-left: 0;
-    margin-right: 0;
+.contribute h3 {
+    font-size: 23px;
+    font-weight: normal;
+    margin-top: 40px;
+    margin-bottom: 20px;
 }
 
-.stamp {
-    margin-left: 0;
-    margin-right: 0;
+.contribute p {
+    max-width: 680px;
+    margin: 18px 0 22px;
+    line-height: 1.85;
 }
 
-/* SECTION HEADINGS */
-.section-heading {
-    justify-content: flex-start !important;
-    gap: 25px;
+.contribute ul {
+    max-width: 650px;
+    padding-left: 25px;
+    margin-top: 20px;
+    margin-bottom: 35px;
+    line-height: 1.85;
 }
 
-/* ABOUT */
-#about {
+.contribute li {
+    padding-left: 5px;
+    margin-bottom: 9px;
+}
+
+.contribute p em {
     display: block;
-    text-align: left !important;
+    max-width: 600px;
+    font-size: 20px;
+    line-height: 1.6;
+    margin-top: 25px;
+    margin-bottom: 30px;
 }
 
-.about-grid {
-    display: grid;
-    grid-template-columns: 1fr 1.5fr;
-    gap: 50px;
-    text-align: left !important;
+/* EMAIL BUTTON */
+
+.contribute .email-button,
+.contribute .coming-soon {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 26px;
+    background: white;
+    color: black;
+    border: 1px solid black;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: background 0.2s ease, color 0.2s ease;
 }
 
-/* ARCHIVE */
-.archive-placeholder {
-    text-align: left !important;
+.contribute .email-button:hover,
+.contribute .coming-soon:hover {
+    background: black;
+    color: white;
 }
 
 /* CONTACT */
+
 .contact {
-    text-align: left !important;
+    padding: 45px 12%;
+    text-align: left;
+    border-bottom: 1px solid black;
+}
+
+.contact h2 {
+    font-size: 32px;
+    font-weight: normal;
 }
 
 /* FOOTER */
+
 footer {
-    justify-content: flex-start !important;
-    gap: 25px;
+    display: flex;
+    justify-content: flex-start;
+    padding: 15px 4%;
+    border-top: 1px solid black;
+    font-size: 12px;
 }
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+    .logo {
+        letter-spacing: -2px;
+    }
+
+    header {
+        padding: 18px 7% 0;
+    }
+
+    nav {
+        gap: 15px;
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 35px 7%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .section {
+        padding: 45px 7%;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .about-grid h3 {
+        font-size: 27px;
+    }
+
+    .section-heading {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .methodology {
+        padding: 45px 7%;
+    }
+
+    .contribute {
+        padding: 45px 7% 60px;
+    }
+
+    .contribute .section-heading {
+        margin-bottom: 30px;
+    }
+
+    .contribute h3 {
+        margin-top: 35px;
+        font-size: 21px;
+    }
+
+    .contribute p,
+    .contribute ul {
+        font-size: 15px;
+    }
+
+    .contribute p em {
+        font-size: 18px;
+    }
+
+    .contact {
+        padding: 45px 7%;
+    }
+
+    footer {
+        padding: 15px 7%;
+    }
+}
+
+/* CONSISTENT LEFT ALIGNMENT */
+
+body,
+body * {
+    text-align: left;
 }
 
 </style>
@@ -500,105 +444,141 @@ footer {
 <body>
 
 <div class="topline">
-  <span>EST. 2026</span>
+    <span>EST. 2026</span>
 </div>
 
 <header>
-  <div class="logo">the boy issue</div>
-  <div class="subtitle">
-    a portrait of boyhood in the present tense.
- <a href="https://www.instagram.com/THE_BOY_ISSUE/"
-   target="_blank"
-   rel="noopener noreferrer"
-   aria-label="Instagram"
-   style="display:inline-block; color:black; text-decoration:none;">
 
-  <svg width="28" height="28" viewBox="0 0 24 24"
-       fill="none" stroke="black" stroke-width="1.5"
-       stroke-linecap="round" stroke-linejoin="round"
-       xmlns="http://www.w3.org/2000/svg">
-    <rect x="3" y="3" width="18" height="18" rx="4"/>
-    <circle cx="12" cy="12" r="4"/>
-    <circle cx="17.5" cy="6.5" r="0.8" fill="black"/>
-  </svg>
+    <div class="logo">the boy issue</div>
 
-</a>
-  </div>
-  <nav>
-    <a href="#about">ABOUT</a>
-    <a href="#archive">THE ARCHIVE</a>
-    <a href="#contribute">CONTRIBUTE</a>
-    <a href="#contact">CONTACT</a>
-  </nav>
+    <div class="subtitle">
+        a portrait of boyhood in the present tense.
+
+        <a class="instagram-icon"
+           href="https://www.instagram.com/THE_BOY_ISSUE/"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Instagram">
+
+            <svg width="24" height="24"
+                 viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="black"
+                 stroke-width="1.5"
+                 stroke-linecap="round"
+                 stroke-linejoin="round"
+                 xmlns="http://www.w3.org/2000/svg">
+
+                <rect x="3" y="3" width="18" height="18" rx="4"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r="0.8" fill="black"/>
+
+            </svg>
+        </a>
+    </div>
+
+    <nav>
+        <a href="#about">ABOUT</a>
+        <a href="#archive">THE ARCHIVE</a>
+        <a href="#contribute">CONTRIBUTE</a>
+        <a href="#contact">CONTACT</a>
+    </nav>
+
 </header>
 
 <main>
 
-  <h1>
-    what if we were just as curious about boyhood?
-  </h1>
+<!-- INTRODUCTION -->
 
-  <p>
-   there is a stark, profound curiousity in our culture today for the coming of age of females, aka girlhood. this has given way to countless iconic cultural artifacts- movies like The Virgin Suicides, the musical talents of Lorde and Courtney Love. It's not that we have solved girlhood, it's that there lacks dedicated inquiry into boyhood.
-  </p>
+<section class="hero">
 
-  <p>
-Over the past years, I have become increasingly passionate about our need to cast the same curiosity, the same interest that gave way to media like Lady Bird, the same obsession that gives way to essayists publishing pieces about "digital girlhood".
+    <h1>
+        what if we were just as curious about boyhood?
+    </h1>
 
-This project seeks to document and examine the interior lives of boys growing up in the present cultural moment. through personal accounts, observations, and written reflections, it aims to develop a qualitative portrait of contemporary boyhood and the social, cultural, and interpersonal forces that shape it.
-    
-    <p/>
-  <p>“The first act of violence that patriarchy demands of males is not violence toward women. Instead patriarchy demands of all males that they engage in acts of psychic self-mutilation, that they kill off the emotional parts of themselves. If an individual is not successful in emotionally crippling himself, he can count on patriarchal men to enact rituals of power that will assault his self-esteem.” ― bell hooks</p></p>
+    <p>
+        there is a stark, profound curiousity in our culture today for the coming of age of females, aka girlhood. this has given way to countless iconic cultural artifacts- movies like The Virgin Suicides, the musical talents of Lorde and Courtney Love. It's not that we have solved girlhood, it's that there lacks dedicated inquiry into boyhood.
+    </p>
 
-  <svg class="stamp" viewBox="0 0 120 120"
-       xmlns="http://www.w3.org/2000/svg"
-       fill="none" stroke="black" stroke-width="1.2">
-    <circle cx="60" cy="60" r="48"/>
-    <circle cx="60" cy="60" r="30"/>
-    <ellipse cx="60" cy="60" rx="16" ry="48"
-             transform="rotate(45 60 60)"/>
-    <ellipse cx="60" cy="60" rx="16" ry="48"
-             transform="rotate(-45 60 60)"/>
-    <circle cx="60" cy="60" r="5" fill="black"/>
-    <circle cx="60" cy="12" r="2" fill="black"/>
-    <circle cx="102" cy="60" r="2" fill="black"/>
-  </svg>
+    <p>
+        Over the past years, I have become increasingly passionate about our need to cast the same curiosity, the same interest that gave way to media like Lady Bird, the same obsession that gives way to essayists publishing pieces about "digital girlhood".
+    </p>
+
+    <p>
+        This project seeks to document and examine the interior lives of boys growing up in the present cultural moment. through personal accounts, observations, and written reflections, it aims to develop a qualitative portrait of contemporary boyhood and the social, cultural, and interpersonal forces that shape it.
+    </p>
+
+    <p>
+        “The first act of violence that patriarchy demands of males is not violence toward women. Instead patriarchy demands of all males that they engage in acts of psychic self-mutilation, that they kill off the emotional parts of themselves. If an individual is not successful in emotionally crippling himself, he can count on patriarchal men to enact rituals of power that will assault his self-esteem.” ― bell hooks
+    </p>
+
+    <svg class="stamp"
+         viewBox="0 0 120 120"
+         xmlns="http://www.w3.org/2000/svg"
+         fill="none"
+         stroke="black"
+         stroke-width="1.2">
+
+        <circle cx="60" cy="60" r="48"/>
+        <circle cx="60" cy="60" r="30"/>
+        <ellipse cx="60" cy="60" rx="16" ry="48"
+                 transform="rotate(45 60 60)"/>
+        <ellipse cx="60" cy="60" rx="16" ry="48"
+                 transform="rotate(-45 60 60)"/>
+        <circle cx="60" cy="60" r="5" fill="black"/>
+        <circle cx="60" cy="12" r="2" fill="black"/>
+        <circle cx="102" cy="60" r="2" fill="black"/>
+
+    </svg>
+
 </section>
+
+<!-- ABOUT -->
 
 <section class="section" id="about">
 
-  <div class="section-heading">
-    <h2>01 / ABOUT THE PROJECT</h2>
-    <span>THE PREMISE</span>
-  </div>
-
-  <div class="about-grid">
-    <h3>accept/reject/deny/succumb/transpose/deflect/</h3>
-
-    <div>
-      <p>
-        the notion of boyhood is met with great trepidation. in progressive circles, conversations about men become oddly fraught, unless a female subject is central. the reality is that boys inner lives do not stop because the subject of them has become politically complex. our very existance is inherently contradictory.
-<p/>
-i argue that if we do not open up an introspective space for boys to earnestly explore their interiority, about the mythology of patriarchy and the narratives tied to it, our collective ability and will to love and accept one another as a species will come to a screeching, grinding halt.
-</p>
-      <p>
-I am interested in the mundane, the uncomfortable, the comical, the tragic, the unspoken.
-<p/>
-  <p>
-this is not an attempt to define masculinity. this is not an attempt to be corrective or edgy- i hope to demolish the very structures that would lead someone to believe the latter.
-      </p>
+    <div class="section-heading">
+        <h2>01 / ABOUT THE PROJECT</h2>
+        <span>THE PREMISE</span>
     </div>
-  </div>
+
+    <div class="about-grid">
+
+        <h3>accept/reject/deny/succumb/transpose/deflect/</h3>
+
+        <div>
+
+            <p>
+                the notion of boyhood is met with great trepidation. in progressive circles, conversations about men become oddly fraught, unless a female subject is central. the reality is that boys inner lives do not stop because the subject of them has become politically complex. our very existance is inherently contradictory.
+            </p>
+
+            <p>
+                i argue that if we do not open up an introspective space for boys to earnestly explore their interiority, about the mythology of patriarchy and the narratives tied to it, our collective ability and will to love and accept one another as a species will come to a screeching, grinding halt.
+            </p>
+
+            <p>
+                I am interested in the mundane, the uncomfortable, the comical, the tragic, the unspoken.
+            </p>
+
+            <p>
+                this is not an attempt to define masculinity. this is not an attempt to be corrective or edgy- i hope to demolish the very structures that would lead someone to believe the latter.
+            </p>
+
+        </div>
+
+    </div>
 
 </section>
-  
+
+<!-- METHODOLOGY -->
+
 <section class="methodology" id="methodology">
 
     <div class="section-heading">
         <h2>02 / METHODOLOGY</h2>
     </div>
 
-    <h3>APPROACH & ANALYSIS</h3>
+    <h3>APPROACH &amp; ANALYSIS</h3>
 
     <p>
         this project adopts a qualitative approach to the study of
@@ -636,136 +616,148 @@ this is not an attempt to define masculinity. this is not an attempt to be corre
 
 </section>
 
+<!-- ARCHIVE -->
 
 <section class="section" id="archive">
 
-  <div class="section-heading">
-    <h2>03 / THE ARCHIVE</h2>
-    <span>PERSONAL ACCOUNTS & OBSERVATIONS</span>
-  </div>
+    <div class="section-heading">
+        <h2>03 / THE ARCHIVE</h2>
+        <span>PERSONAL ACCOUNTS &amp; OBSERVATIONS</span>
+    </div>
 
-  <div class="archive-intro">
-    <h3>In their own words.</h3>
-    <p>The archive will make selected contributions and thematic findings publicly accessible through periodic publications.</p>
-  </div>
+    <div class="archive-intro">
+        <h3>In their own words.</h3>
 
-  <div class="archive-placeholder">
-    <div class="number">VOL. 001 — PENDING</div>
-    <h4>The archive is taking shape.</h4>
-  </div>
+        <p>
+            The archive will make selected contributions and thematic findings publicly accessible through periodic publications.
+        </p>
+    </div>
+
+    <div class="archive-placeholder">
+        <div class="number">VOL. 001 — PENDING</div>
+        <h4>The archive is taking shape.</h4>
+    </div>
 
 </section>
 
-
+<!-- PARTICIPATION -->
 
 <section class="contribute" id="contribute">
 
-  <div class="section-heading">
-    <h2>04 / PARTICIPATION</h2>
-    <span>CONTRIBUTE</span>
-  </div>
+    <div class="section-heading">
+        <h2>04 / PARTICIPATION</h2>
+        <span>CONTRIBUTE</span>
+    </div>
 
-  <h3>Contribute</h3>
+    <h3>Contribute</h3>
 
-  <p>We have a two-stage submission process.</p>
+    <p>We have a two-stage submission process.</p>
 
-  <p>
-    First, send an email to express your interest to
-    <a href="mailto:boyhood00000@gmail.com">boyhood00000@gmail.com</a>
-    (that's five zeroes), with the following details:
-  </p>
+    <p>
+        First, send an email to express your interest to
+        <a href="mailto:boyhood00000@gmail.com">boyhood00000@gmail.com</a>
+        (that's five zeroes), with the following details:
+    </p>
 
-  <ul>
-    <li>Your first name, or pseudonym</li>
-    <li>Age</li>
-    <li>General location (country and region, not address)</li>
-    <li>Your contact email</li>
-    <li>Indicate whether or not you'd like to be under a pseudonym</li>
-  </ul>
+    <ul>
+        <li>Your first name, or pseudonym</li>
+        <li>Age</li>
+        <li>General location (country and region, not address)</li>
+        <li>Your contact email</li>
+        <li>Indicate whether or not you'd like to be under a pseudonym</li>
+    </ul>
 
-  <p>
-    In your email, write a short blurb responding to the
-    <strong>following prompt.</strong> Aim for 100–200 words.
-  </p>
+    <p>
+        In your email, write a short blurb responding to the
+        <strong>following prompt.</strong> Aim for 100–200 words.
+    </p>
 
-  <p><em>
-    What's something about experiencing life as a boy in this day and age
-    that you think others (adults or otherwise) fundamentally misunderstand?
-  </em></p>
+    <p>
+        <em>
+            What's something about experiencing life as a boy in this day and age
+            that you think others (adults or otherwise) fundamentally misunderstand?
+        </em>
+    </p>
 
-  <p>We will get back to you in 7–10 business days with a reply.</p>
+    <p>We will get back to you in 7–10 business days with a reply.</p>
 
-  <h3>What should I know as a contributor?</h3>
+    <h3>What should I know as a contributor?</h3>
 
-  <ul>
-    <li>You do not need to be politically engaged, particularly articulate,
-    interested in gender discourse, or have anything especially profound to say.</li>
-    <li>You do not have to use your real name.</li>
-    <li>If your entry is accepted, you have full freedom to withdraw your
-    statement before it's published if you change your mind.</li>
-    <li>You do not have to disclose personal details such as the name
-    of your school or ethnicity.</li>
-    <li>Your entry does not have to be polished. It can be a list,
-    fragmented thoughts, observations, confessions – the most important
-    part is that you are being sincere.</li>
-  </ul>
+    <ul>
+        <li>You do not need to be politically engaged, particularly articulate,
+        interested in gender discourse, or have anything especially profound to say.</li>
 
-  <h3>Safety &amp; Confidentiality</h3>
+        <li>You do not have to use your real name.</li>
 
-  <p>
-    Boyhood is committed to providing a respectful and safe environment
-    for contributors. We understand that personal writing can involve
-    difficult, sensitive, or deeply private experiences.
-  </p>
+        <li>If your entry is accepted, you have full freedom to withdraw your
+        statement before it's published if you change your mind.</li>
 
-  <p>
-    Your submissions and personal information will be treated with care
-    and will not be shared beyond what is necessary to review, edit,
-    and publish your work.
-  </p>
+        <li>You do not have to disclose personal details such as the name
+        of your school or ethnicity.</li>
 
-  <p>
-    However, confidentiality has limits. If a submission raises a serious
-    concern about someone's immediate safety, or suggests that a young
-    person may be experiencing abuse, exploitation, or serious harm,
-    we may need to take appropriate steps to seek help or report the
-    concern to the relevant authorities.
-  </p>
+        <li>Your entry does not have to be polished. It can be a list,
+        fragmented thoughts, observations, confessions – the most important
+        part is that you are being sincere.</li>
+    </ul>
 
-  <p>
-    Where possible and appropriate, we will communicate with the
-    contributor before taking any such steps.
-  </p>
+    <h3>Safety &amp; Confidentiality</h3>
 
-  <p>
-    We do not promise absolute confidentiality, but we will always aim
-    to approach sensitive disclosures with care, discretion, and respect.
-  </p>
+    <p>
+        Boyhood is committed to providing a respectful and safe environment
+        for contributors. We understand that personal writing can involve
+        difficult, sensitive, or deeply private experiences.
+    </p>
 
-<a class="email-button" href="mailto:boyhood00000@gmail.com">
-  EMAIL US →
-  </a>
+    <p>
+        Your submissions and personal information will be treated with care
+        and will not be shared beyond what is necessary to review, edit,
+        and publish your work.
+    </p>
+
+    <p>
+        However, confidentiality has limits. If a submission raises a serious
+        concern about someone's immediate safety, or suggests that a young
+        person may be experiencing abuse, exploitation, or serious harm,
+        we may need to take appropriate steps to seek help or report the
+        concern to the relevant authorities.
+    </p>
+
+    <p>
+        Where possible and appropriate, we will communicate with the
+        contributor before taking any such steps.
+    </p>
+
+    <p>
+        We do not promise absolute confidentiality, but we will always aim
+        to approach sensitive disclosures with care, discretion, and respect.
+    </p>
+
+    <a class="email-button" href="mailto:boyhood00000@gmail.com">
+        EMAIL US →
+    </a>
 
 </section>
+
+<!-- CONTACT -->
 
 <section class="contact" id="contact">
 
-  <h2>Get in touch.</h2>
+    <h2>Get in touch.</h2>
 
-  <p>
-    Questions, ideas or general correspondence?
-    <br><br>
-    <a href="mailto:boyhood00000@gmail.com">boyhood00000@gmail.com</a>
-  </p>
+    <p>
+        Questions, ideas or general correspondence?
+        <br><br>
+        <a href="mailto:boyhood00000@gmail.com">boyhood00000@gmail.com</a>
+    </p>
 
 </section>
-
 
 </main>
 
 <footer>
-  <span>THE BOY ISSUE © 2026</span>
+    <span>THE BOY ISSUE © 2026</span>
 </footer>
 
 </body>
 </html>
+
