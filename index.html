@@ -8,6 +8,7 @@
 <title>the boy issue</title>
 
 <style>
+  
 * {
   box-sizing: border-box;
 }
@@ -19,22 +20,24 @@ html {
 body {
   margin: 0;
   padding: 0;
-  background: #ffffff;
-  color: #000000;
+  background: white;
+  color: black;
   font-family: "Times New Roman", Times, serif;
   font-size: 16px;
   line-height: 1.5;
 }
 
 a {
-  color: #000000;
+  color: black;
   text-decoration: underline;
 }
 
 a:hover {
-  background: #000000;
-  color: #ffffff;
+  background: black;
+  color: white;
 }
+
+/* TOP LINE */
 
 .topline {
   display: flex;
@@ -43,6 +46,8 @@ a:hover {
   border-bottom: 1px solid black;
   font-size: 12px;
 }
+
+/* HEADER */
 
 header {
   padding: 35px 4% 20px;
@@ -62,6 +67,21 @@ header {
   font-style: italic;
 }
 
+.instagram-icon {
+  display: inline-block;
+  color: black;
+  line-height: 0;
+  text-decoration: none;
+}
+
+.instagram-icon:hover {
+  opacity: 0.5;
+  background: white;
+  color: black;
+}
+
+/* NAVIGATION */
+
 nav {
   display: flex;
   justify-content: center;
@@ -73,6 +93,8 @@ nav {
   border-bottom: 1px solid black;
   font-size: 14px;
 }
+
+/* HERO */
 
 .hero {
   padding: 90px 12%;
@@ -112,6 +134,8 @@ nav {
   margin: 45px auto 0;
 }
 
+/* GENERAL SECTIONS */
+
 .section {
   padding: 70px 12%;
   border-bottom: 1px solid black;
@@ -120,6 +144,7 @@ nav {
 .section-heading {
   display: flex;
   justify-content: space-between;
+  align-items: baseline;
   border-bottom: 1px solid black;
   padding-bottom: 10px;
   margin-bottom: 35px;
@@ -134,6 +159,8 @@ nav {
 .section-heading span {
   font-size: 12px;
 }
+
+/* ABOUT */
 
 .about-grid {
   display: grid;
@@ -151,6 +178,8 @@ nav {
   line-height: 1.9;
   margin-bottom: 20px;
 }
+
+/* ARCHIVE */
 
 .archive-intro {
   text-align: center;
@@ -178,48 +207,104 @@ nav {
   letter-spacing: 1px;
 }
 
+/* PARTICIPATION */
+
 .contribute {
-  padding: 80px 12%;
-  background: black;
-  color: white;
-  text-align: center;
+  padding: 85px 12% 100px;
+  background: white;
+  color: black;
+  text-align: left;
+  border-top: 1px solid black;
+  border-bottom: 1px solid black;
 }
 
-.contribute .eyebrow {
-  margin-bottom: 25px;
+.contribute .section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  border-bottom: 1px solid black;
+  padding-bottom: 15px;
+  margin-bottom: 55px;
 }
 
-.contribute h2 {
-  font-size: clamp(38px, 6vw, 65px);
+.contribute .section-heading h2 {
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.contribute h3 {
+  font-size: 23px;
   font-weight: normal;
-  margin-bottom: 25px;
+  margin-top: 55px;
+  margin-bottom: 20px;
 }
 
 .contribute p {
-  max-width: 600px;
-  margin: 20px auto;
-  line-height: 1.9;
+  max-width: 680px;
+  margin: 18px 0 22px;
+  line-height: 1.85;
 }
 
-.coming-soon {
-  display: inline-block;
-  border: 1px solid white;
-  padding: 12px 30px;
-  margin-top: 25px;
-  font-size: 13px;
-  letter-spacing: 1px;
-  text-transform: uppercase;
+.contribute ul {
+  max-width: 650px;
+  padding-left: 25px;
+  margin-top: 20px;
+  margin-bottom: 35px;
+  line-height: 1.85;
 }
+
+.contribute li {
+  padding-left: 5px;
+  margin-bottom: 9px;
+}
+
+.contribute p em {
+  display: block;
+  max-width: 600px;
+  font-size: 20px;
+  line-height: 1.6;
+  margin-top: 30px;
+  margin-bottom: 35px;
+}
+
+/* EMAIL BUTTON */
+
+.contribute .email-button,
+.contribute .coming-soon {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 13px 26px;
+  background: white;
+  color: black;
+  border: 1px solid black;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.contribute .email-button:hover,
+.contribute .coming-soon:hover {
+  background: black;
+  color: white;
+}
+
+/* CONTACT */
 
 .contact {
   padding: 70px 10%;
   text-align: center;
+  border-top: 1px solid black;
 }
 
 .contact h2 {
   font-size: 36px;
   font-weight: normal;
 }
+
+/* FOOTER */
 
 footer {
   display: flex;
@@ -229,7 +314,10 @@ footer {
   font-size: 12px;
 }
 
+/* MOBILE */
+
 @media (max-width: 650px) {
+
   .logo {
     letter-spacing: -2px;
   }
@@ -253,135 +341,7 @@ footer {
   }
 
   .contribute {
-    padding: 65px 7%;
-  }
-
-  footer {
-    flex-direction: column;
-    gap: 8px;
-    text-align: center;
-  }
-}
-
-  .instagram-icon {
-    display: inline-block;
-    color: #000;
-    line-height: 0;
-    text-decoration: none;
-}
-
-.instagram-icon:hover {
-    opacity: 0.5;
-}
-
-  
-.email-button {
-  display: inline-block;
-  margin-top: 20px;
-  padding: 10px 18px;
-  border: 1px solid black;
-  color: black;
-  background: white;
-  font-family: "Times New Roman", serif;
-  font-size: 14px;
-  text-decoration: none;
-  letter-spacing: 1px;
-}
-
-.email-button:hover {
-  background: black;
-  color: white;
-}
-
-  
-/* PARTICIPATION SECTION */
-
-.contribute {
-  padding-top: 90px;
-  padding-bottom: 100px;
-  border-top: 1px solid black;
-}
-
-.contribute .section-heading {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  border-bottom: 1px solid black;
-  padding-bottom: 15px;
-  margin-bottom: 55px;
-}
-
-.contribute h3 {
-  font-family: "Times New Roman", serif;
-  font-size: 23px;
-  font-weight: normal;
-  margin-top: 55px;
-  margin-bottom: 22px;
-}
-
-.contribute p {
-  max-width: 680px;
-  line-height: 1.8;
-  margin-bottom: 22px;
-}
-
-.contribute ul {
-  max-width: 650px;
-  padding-left: 25px;
-  margin-top: 20px;
-  margin-bottom: 30px;
-  line-height: 1.9;
-}
-
-.contribute li {
-  padding-left: 5px;
-  margin-bottom: 9px;
-}
-
-.contribute p em {
-  display: block;
-  max-width: 600px;
-  font-size: 20px;
-  line-height: 1.6;
-  margin-top: 30px;
-  margin-bottom: 35px;
-}
-
-/* EMAIL BUTTON */
-
-.contribute a.coming-soon {
-  display: inline-block;
-  margin-top: 35px;
-  padding: 13px 24px;
-  background-color: white;
-  color: black;
-  border: 1px solid black;
-  font-family: "Times New Roman", serif;
-  font-size: 13px;
-  letter-spacing: 2px;
-  text-decoration: none;
-  transition: background-color 0.2s ease, color 0.2s ease;
-}
-
-.contribute a.coming-soon:hover {
-  background-color: black;
-  color: white;
-}
-
-/* CONTACT SECTION */
-
-.contact {
-  padding-top: 65px;
-  padding-bottom: 80px;
-  border-top: 1px solid black;
-}
-
-/* MOBILE SPACING */
-
-@media (max-width: 600px) {
-  .contribute {
-    padding-top: 55px;
-    padding-bottom: 65px;
+    padding: 55px 7% 70px;
   }
 
   .contribute .section-heading {
@@ -401,6 +361,19 @@ footer {
   .contribute p em {
     font-size: 18px;
   }
+
+  .contact {
+    padding: 55px 7%;
+  }
+
+  footer {
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+  }
+}
+
+</style>
 
 </style>
 </head>
