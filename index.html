@@ -162,23 +162,23 @@ nav {
 /* ABOUT */
 
 #about {
+    display: block;
+    text-align: left !important;
+}
+
+.about-grid {
     display: grid;
-    justify-items: start;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 50px;
     align-items: start;
-    text-align: left;
+    text-align: left !important;
 }
 
-.about-grid h3 {
-  font-size: 32px;
-  line-height: 1.25;
-  font-weight: normal;
+.about-grid h3,
+.about-grid p,
+.about-grid div {
+    text-align: left !important;
 }
-
-.about-grid p {
-  line-height: 1.9;
-  margin-bottom: 20px;
-}
-
 /* ARCHIVE */
 
 .archive-intro {
