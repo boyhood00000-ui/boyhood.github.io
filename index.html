@@ -418,24 +418,78 @@ footer {
   body {
     text-align: left;
 }
-/* FORCE LEFT ALIGNMENT */
+/* GLOBAL LEFT ALIGNMENT */
+
 body,
-body *,
-header,
-main,
-section,
-footer,
-nav,
-h1, h2, h3, h4,
-p,
-a,
-li,
-ul,
-blockquote {
+body * {
     text-align: left !important;
 }
 
-</style>
+/* HEADER */
+header {
+    text-align: left !important;
+}
+
+/* NAVIGATION */
+nav {
+    justify-content: flex-start !important;
+}
+
+/* INTRODUCTION */
+.hero {
+    text-align: left !important;
+}
+
+.hero h1 {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.hero p {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.stamp {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+/* SECTION HEADINGS */
+.section-heading {
+    justify-content: flex-start !important;
+    gap: 25px;
+}
+
+/* ABOUT */
+#about {
+    display: block;
+    text-align: left !important;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 50px;
+    text-align: left !important;
+}
+
+/* ARCHIVE */
+.archive-placeholder {
+    text-align: left !important;
+}
+
+/* CONTACT */
+.contact {
+    text-align: left !important;
+}
+
+/* FOOTER */
+footer {
+    justify-content: flex-start !important;
+    gap: 25px;
+}
+}
 
 </style>
 </head>
